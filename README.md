@@ -48,7 +48,7 @@ Ever tried to copy a table from a government website or data platform, only to g
 | 🧹 **Whitespace Cleanup** | Removes extra newlines, spaces, HTML fragments from cells |
 | 💡 **Table Highlight** | Hover over table list to highlight corresponding table on page |
 | 📁 **Smart Naming** | Auto-generates filename: PageTitle_tables_timestamp.csv / .xlsx |
-| 🔒 **Up to 5 tables/page** | Free tier exports the first 5 tables detected on each page |
+| 🔒 **Up to 5 tables/page** | Free tier exports any 5 tables per page; preview every table |
 
 ### ⭐ Pro (License)
 
@@ -114,7 +114,7 @@ Ever tried to copy a table from a government website or data platform, only to g
 
 ## Pricing
 
-The free tier exports up to 5 tables per page. A single-tool license removes that export limit, and the full suite covers the premium features of all VKT extensions.
+The free tier exports up to 5 tables per page (any 5 — every table can be previewed). A single-tool license removes that export limit, and the full suite covers the premium features of all VKT extensions.
 
 See [VKT Pricing](https://www.annmax1983.com/pricing.html) for license options and prices.
 

@@ -46,7 +46,7 @@ Una extensión ligera para el navegador que extrae tablas HTML nativas y cuadrí
 | 🧹 **Limpieza de espacios** | Elimina saltos de línea extra, espacios y fragmentos HTML de las celdas |
 | 💧 **Resaltado de tablas** | Pasa el ratón sobre la lista de tablas para resaltar la tabla correspondiente en la página |
 | 📁 **Nomenclatura inteligente** | Genera automáticamente el nombre del archivo: TituloPagina_tables_marcatiempo.csv / .xlsx |
-| 🔒 **Hasta 5 tablas/página** | El nivel gratuito exporta las primeras 5 tablas detectadas en cada página |
+| 🔒 **5 tablas/página a elegir** | El nivel gratuito exporta 5 tablas cualesquiera por página; todas se pueden previsualizar |
 
 ### ⭐ Pro (Licencia)
 
@@ -112,7 +112,7 @@ Una extensión ligera para el navegador que extrae tablas HTML nativas y cuadrí
 
 ## Precios
 
-El plan gratuito exporta hasta 5 tablas por página. Una licencia de herramienta individual elimina ese límite de exportación y la suite completa cubre las funciones premium de todas las extensiones VKT.
+El plan gratuito exporta 5 tablas cualesquiera por página (todas se pueden previsualizar). Una licencia de herramienta individual elimina ese límite de exportación y la suite completa cubre las funciones Pro de todas las extensiones VKT.
 
 Consulta [VKT Pricing](https://www.annmax1983.com/pricing.html) para las opciones de licencia y los precios.
 

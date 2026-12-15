@@ -46,7 +46,7 @@ Schon mal versucht, eine Tabelle von einer Behörden-Website oder Datenplattform
 | 🧹 **Whitespace-Bereinigung** | Entfernt überflüssige Zeilenumbrüche, Leerzeichen und HTML-Fragmente aus Zellen |
 | 💡 **Tabellen-Hervorhebung** | Beim Überfahren der Tabellenliste wird die entsprechende Tabelle auf der Seite hervorgehoben |
 | 📁 **Intelligente Benennung** | Dateiname wird automatisch generiert: Seitentitel_tabellen_zeitstempel.csv / .xlsx |
-| 🔒 **Bis zu 5 Tabellen/Seite** | Kostenlose Stufe exportiert die ersten 5 erkannten Tabellen pro Seite |
+| 🔒 **5 Tabellen/Seite, frei wählbar** | Die kostenlose Stufe exportiert beliebige 5 Tabellen pro Seite; jede Tabelle lässt sich vorher ansehen |
 
 ### ⭐ Pro (Lizenz)
 
@@ -112,7 +112,7 @@ Schon mal versucht, eine Tabelle von einer Behörden-Website oder Datenplattform
 
 ## Preise
 
-Die kostenlose Version exportiert bis zu 5 Tabellen pro Seite. Eine Einzellizenz hebt dieses Exportlimit auf, das Komplettpaket deckt die Pro-Funktionen aller VKT-Erweiterungen ab.
+Die kostenlose Version exportiert beliebige 5 Tabellen pro Seite (jede Tabelle lässt sich vorher ansehen). Eine Einzellizenz hebt dieses Exportlimit auf, das Komplettpaket deckt die Pro-Funktionen aller VKT-Erweiterungen ab.
 
 Details zu Lizenzoptionen und Preisen: [VKT Preise](https://www.annmax1983.com/pricing.html).
 

@@ -46,7 +46,7 @@ Vous avez déjà essayé de copier un tableau depuis un site gouvernemental ou u
 | 🧹 **Nettoyage des espaces** | Supprime les sauts de ligne, espaces et fragments HTML superflus des cellules |
 | 💡 **Surbrillance des tableaux** | Survolez la liste des tableaux pour mettre en surbrillance le tableau correspondant sur la page |
 | 📁 **Nommage intelligent** | Génère automatiquement le nom de fichier : TitreDeLaPage_tables_horodatage.csv / .xlsx |
-| 🔒 **5 tableaux/page max** | Le niveau gratuit exporte les 5 premiers tableaux détectés sur chaque page |
+| 🔒 **5 tableaux/page au choix** | Le niveau gratuit exporte 5 tableaux au choix par page, tous consultables en aperçu |
 
 ### ⭐ Pro (Licence)
 
@@ -112,7 +112,7 @@ Vous avez déjà essayé de copier un tableau depuis un site gouvernemental ou u
 
 ## Tarifs
 
-Le plan gratuit exporte jusqu'à 5 tableaux par page. Une licence outil individuel supprime cette limite d'export et la suite complète couvre les fonctions Pro de toutes les extensions VKT.
+Le plan gratuit exporte 5 tableaux au choix par page (chaque tableau peut être prévisualisé). Une licence outil individuel supprime cette limite d'export et la suite complète couvre les fonctions Pro de toutes les extensions VKT.
 
 Voir les [tarifs VKT](https://www.annmax1983.com/pricing.html) pour les options de licence et les prix.
 
